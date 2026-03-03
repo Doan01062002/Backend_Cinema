@@ -26,8 +26,8 @@ spring:
       client:
         registration:
           google:
-            # client-id: 915639203956-0veoflgkadsac1p1d1qeeubjoe1ulhhu.apps.googleusercontent.com
-            # client-secret: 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
+            client-id: ${GOOGLE_CLIENT_ID}
+            client-secret: ${GOOGLE_CLIENT_SECRET}
 
 
 jwt:
